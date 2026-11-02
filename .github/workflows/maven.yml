@@ -46,7 +46,7 @@ jobs:
         mvn test
     
     - name: Upload artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: java-collector
         path: services/java-collector/target/*.jar
