@@ -32,10 +32,16 @@ services:
   telegram-bot:
     build:
       context: ./telegramBot
+    depends_on:
+      postgres:
+        condition: service_healthy
     environment:
       TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN}
       TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID}
       ANALYTICS_API_TOKEN: ${ANALYTICS_API_TOKEN}
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/moex
+      SPRING_DATASOURCE_USERNAME: moex
+      SPRING_DATASOURCE_PASSWORD: moex
     ports:
       - "8085:8085"
     restart: unless-stopped

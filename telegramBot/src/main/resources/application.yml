@@ -1,6 +1,12 @@
 spring:
   application:
     name: telegram-bot
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/moex}
+    username: ${SPRING_DATASOURCE_USERNAME:moex}
+    password: ${SPRING_DATASOURCE_PASSWORD:moex}
+  flyway:
+    table: telegram_bot_flyway_schema_history
 server:
   port: 8085
 telegram:

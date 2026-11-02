@@ -13,6 +13,7 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.server.ResponseStatusException;
 
 import com.telegram.service.NotificationService;
+import com.telegram.service.SignalNotificationRegistry;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
@@ -24,6 +25,7 @@ public class TelegramController {
     private static final String ANALYTICS_TOKEN_HEADER = "X-Analytics-Token";
 
     private final NotificationService notifier;
+    private final SignalNotificationRegistry notificationRegistry;
 
     @Value("${analytics.api-token}")
     private String analyticsApiToken;
@@ -49,8 +51,18 @@ public class TelegramController {
             throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Invalid analytics token");
         }
 
-        notifier.sendNotification(formatSignal(signal));
-        return "ok";
+        if (!notificationRegistry.claim(signal)) {
+            return "duplicate";
+        }
+
+        try {
+            notifier.sendNotification(formatSignal(signal));
+            notificationRegistry.markSent(signal);
+            return "sent";
+        } catch (RuntimeException error) {
+            notificationRegistry.markFailed(signal);
+            throw error;
+        }
     }
 
     private boolean isAuthorized(String requestToken) {
