@@ -21,14 +21,14 @@ jobs:
     - name: Build Java image
       run: |
         cd services/java-collector
-        docker build -t ghcr.io/${{ github.repository }}/java-collector:latest .
+        docker build -t ghcr.io/griga21/trading-analysis/java-collector:latest .
     
     - name: Build Python image
       run: |
         cd services/python-analytics
-        docker build -t ghcr.io/${{ github.repository }}/python-analytics:latest .
+        docker build -t ghcr.io/griga21/trading-analysis/python-analytics:latest .
     
     - name: Push images
       run: |
-        docker push ghcr.io/${{ github.repository }}/java-collector:latest
-        docker push ghcr.io/${{ github.repository }}/python-analytics:latest
+        docker push ghcr.io/griga21/trading-analysis/java-collector:latest
+        docker push ghcr.io/griga21/trading-analysis/python-analytics:latest
