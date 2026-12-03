@@ -1,106 +1,859 @@
-2026-10-30T10:59:46.008+03:00  INFO 13004 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Starting ApiSecuritiesControllerTest using Java 17.0.2 with PID 13004 (started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
-2026-10-30T10:59:46.023+03:00  INFO 13004 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : No active profile set, falling back to 1 default profile: "default"
-2026-10-30T10:59:52.433+03:00  INFO 13004 --- [moex-collector] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-10-30T10:59:52.435+03:00  INFO 13004 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-10-30T10:59:52.441+03:00  INFO 13004 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 5 ms
-2026-10-30T10:59:52.771+03:00  INFO 13004 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Started ApiSecuritiesControllerTest in 7.854 seconds (process running for 10.541)
-2026-10-30T11:00:20.077+03:00  INFO 11628 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Starting ApiSecuritiesControllerTest using Java 17.0.2 with PID 11628 (started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
-2026-10-30T11:00:20.083+03:00  INFO 11628 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : No active profile set, falling back to 1 default profile: "default"
-2026-10-30T11:00:26.132+03:00  INFO 11628 --- [moex-collector] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-10-30T11:00:26.134+03:00  INFO 11628 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-10-30T11:00:26.141+03:00  INFO 11628 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 6 ms
-2026-10-30T11:00:26.416+03:00  INFO 11628 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Started ApiSecuritiesControllerTest in 7.245 seconds (process running for 9.288)
-2026-10-30T11:02:02.000+03:00  INFO 13288 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Starting ApiSecuritiesControllerTest using Java 17.0.2 with PID 13288 (started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
-2026-10-30T11:02:02.003+03:00  INFO 13288 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : No active profile set, falling back to 1 default profile: "default"
-2026-10-30T11:02:12.529+03:00  INFO 13288 --- [moex-collector] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-10-30T11:02:12.532+03:00  INFO 13288 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-10-30T11:02:12.543+03:00  INFO 13288 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 8 ms
-2026-10-30T11:02:13.271+03:00  INFO 13288 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Started ApiSecuritiesControllerTest in 11.954 seconds (process running for 14.107)
-2026-10-30T11:07:37.250+03:00  INFO 6768 --- [moex-collector] [main] com.trading.CollectorApplication         : Starting CollectorApplication using Java 17.0.2 with PID 6768 (C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector\target\classes started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
-2026-10-30T11:07:37.253+03:00  INFO 6768 --- [moex-collector] [main] com.trading.CollectorApplication         : No active profile set, falling back to 1 default profile: "default"
-2026-10-30T11:07:37.942+03:00  INFO 6768 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-10-30T11:07:38.140+03:00  INFO 6768 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 186 ms. Found 2 JPA repository interfaces.
-2026-10-30T11:07:39.442+03:00  INFO 6768 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
-2026-10-30T11:07:39.457+03:00  INFO 6768 --- [moex-collector] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-10-30T11:07:39.457+03:00  INFO 6768 --- [moex-collector] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
-2026-10-30T11:07:39.607+03:00  INFO 6768 --- [moex-collector] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2026-10-30T11:07:39.608+03:00  INFO 6768 --- [moex-collector] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2287 ms
-2026-10-30T11:07:39.864+03:00  INFO 6768 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-10-30T11:07:40.206+03:00  INFO 6768 --- [moex-collector] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@60bf494c
-2026-10-30T11:07:40.208+03:00  INFO 6768 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-10-30T11:07:40.341+03:00  INFO 6768 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
-2026-10-30T11:07:40.343+03:00  INFO 6768 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
-2026-10-30T11:07:40.343+03:00  INFO 6768 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : 
-2026-10-30T11:07:40.370+03:00  INFO 6768 --- [moex-collector] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/trading_data (PostgreSQL 18.3)
-2026-10-30T11:07:40.378+03:00  WARN 6768 --- [moex-collector] [main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 18.3 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
-2026-10-30T11:07:40.480+03:00  INFO 6768 --- [moex-collector] [main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.072s)
-2026-10-30T11:07:40.506+03:00  INFO 6768 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 4
-2026-10-30T11:07:40.509+03:00  INFO 6768 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
-2026-10-30T11:07:40.631+03:00  INFO 6768 --- [moex-collector] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-10-30T11:07:40.746+03:00  INFO 6768 --- [moex-collector] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
-2026-10-30T11:07:40.811+03:00  INFO 6768 --- [moex-collector] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-10-30T11:07:41.232+03:00  INFO 6768 --- [moex-collector] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-10-30T11:07:41.327+03:00  WARN 6768 --- [moex-collector] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-10-30T11:07:42.414+03:00  INFO 6768 --- [moex-collector] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-10-30T11:07:42.585+03:00  INFO 6768 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-10-30T11:07:43.069+03:00  INFO 6768 --- [moex-collector] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-10-30T11:07:43.648+03:00  WARN 6768 --- [moex-collector] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-10-30T11:07:44.444+03:00  INFO 6768 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
-2026-10-30T11:07:44.465+03:00  INFO 6768 --- [moex-collector] [main] com.trading.CollectorApplication         : Started CollectorApplication in 7.734 seconds (process running for 8.219)
-2026-10-30T11:07:44.470+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : === CHECKING DATABASE ===
-2026-10-30T11:07:44.764+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for SBER is from 2026-10-20. Loading 10 missing days.
-2026-10-30T11:07:44.765+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for SBER from 2026-10-20 to 2026-10-30
-2026-10-30T11:07:44.765+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for SBER from 2026-10-20 to 2026-10-30
-2026-10-30T11:07:48.309+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 9 candles for SBER
-2026-10-30T11:07:48.310+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 9 for SBER, total so far: 9
-2026-10-30T11:07:48.428+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 0 candles for SBER
-2026-10-30T11:07:48.562+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : SBER: loaded 9 candles
-2026-10-30T11:07:48.565+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for GAZP is from 2026-10-20. Loading 10 missing days.
-2026-10-30T11:07:48.566+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for GAZP from 2026-10-20 to 2026-10-30
-2026-10-30T11:07:48.566+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for GAZP from 2026-10-20 to 2026-10-30
-2026-10-30T11:07:48.933+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 9 candles for GAZP
-2026-10-30T11:07:48.933+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 9 for GAZP, total so far: 9
-2026-10-30T11:07:49.728+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 0 candles for GAZP
-2026-10-30T11:07:49.743+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : GAZP: loaded 9 candles
-2026-10-30T11:07:49.750+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for LKOH is from 2026-10-20. Loading 10 missing days.
-2026-10-30T11:07:49.750+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for LKOH from 2026-10-20 to 2026-10-30
-2026-10-30T11:07:49.751+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for LKOH from 2026-10-20 to 2026-10-30
-2026-10-30T11:07:50.560+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 9 candles for LKOH
-2026-10-30T11:07:50.561+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 9 for LKOH, total so far: 9
-2026-10-30T11:07:50.664+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 0 candles for LKOH
-2026-10-30T11:07:50.697+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : LKOH: loaded 9 candles
-2026-10-30T11:07:50.701+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for MTSS is from 2026-10-20. Loading 10 missing days.
-2026-10-30T11:07:50.702+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for MTSS from 2026-10-20 to 2026-10-30
-2026-10-30T11:07:50.702+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for MTSS from 2026-10-20 to 2026-10-30
-2026-10-30T11:07:50.862+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 9 candles for MTSS
-2026-10-30T11:07:50.863+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 9 for MTSS, total so far: 9
-2026-10-30T11:07:51.459+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 0 candles for MTSS
-2026-10-30T11:07:51.474+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : MTSS: loaded 9 candles
-2026-10-30T11:07:51.477+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : No candle data found for YDEX. Loading data for the last 10 years.
-2026-10-30T11:07:51.478+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for YDEX from 2016-10-30 to 2026-10-30
-2026-10-30T11:07:51.478+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for YDEX from 2016-10-30 to 2026-10-30
-2026-10-30T11:07:51.991+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 500 candles for YDEX
-2026-10-30T11:07:51.992+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 500 for YDEX, total so far: 500
-2026-10-30T11:07:52.178+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 207 candles for YDEX
-2026-10-30T11:07:52.179+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 207 for YDEX, total so far: 707
-2026-10-30T11:07:52.280+03:00  INFO 6768 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 0 candles for YDEX
-2026-10-30T11:07:52.598+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : YDEX: loaded 707 candles
-2026-10-30T11:07:52.598+03:00  INFO 6768 --- [moex-collector] [main] com.trading.config.DataInitializer       : === INITIAL DATA CHECK COMPLETED ===
-2026-10-30T11:08:57.632+03:00  INFO 6768 --- [moex-collector] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-10-30T11:08:57.633+03:00  INFO 6768 --- [moex-collector] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-10-30T11:08:57.635+03:00  INFO 6768 --- [moex-collector] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
-2026-10-30T11:09:34.183+03:00  INFO 6768 --- [moex-collector] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-10-30T11:09:34.188+03:00  INFO 6768 --- [moex-collector] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-10-30T11:09:34.195+03:00  INFO 6768 --- [moex-collector] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-10-30T13:22:02.298+03:00  INFO 16940 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Starting ApiSecuritiesControllerTest using Java 17.0.2 with PID 16940 (started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
-2026-10-30T13:22:02.300+03:00  INFO 16940 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : No active profile set, falling back to 1 default profile: "default"
-2026-10-30T13:22:06.163+03:00  INFO 16940 --- [moex-collector] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-10-30T13:22:06.164+03:00  INFO 16940 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-10-30T13:22:06.166+03:00  INFO 16940 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
-2026-10-30T13:22:06.354+03:00  INFO 16940 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Started ApiSecuritiesControllerTest in 4.657 seconds (process running for 6.383)
-2026-10-30T13:54:56.913+03:00  INFO 9716 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Starting ApiSecuritiesControllerTest using Java 17.0.2 with PID 9716 (started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
-2026-10-30T13:54:56.919+03:00  INFO 9716 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : No active profile set, falling back to 1 default profile: "default"
-2026-10-30T13:55:04.819+03:00  INFO 9716 --- [moex-collector] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-10-30T13:55:04.820+03:00  INFO 9716 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-10-30T13:55:04.823+03:00  INFO 9716 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
-2026-10-30T13:55:05.204+03:00  INFO 9716 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Started ApiSecuritiesControllerTest in 9.666 seconds (process running for 13.242)
+2026-12-03T13:54:01.175+03:00  INFO 9636 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Starting ApiSecuritiesControllerTest using Java 17.0.2 with PID 9636 (started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
+2026-12-03T13:54:01.182+03:00  INFO 9636 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T13:54:04.243+03:00  INFO 9636 --- [moex-collector] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T13:54:04.244+03:00  INFO 9636 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T13:54:04.246+03:00  INFO 9636 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-03T13:54:04.427+03:00  INFO 9636 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Started ApiSecuritiesControllerTest in 3.736 seconds (process running for 5.806)
+2026-12-03T13:54:36.053+03:00  INFO 15108 --- [moex-collector] [main] com.trading.CollectorApplication         : Starting CollectorApplication using Java 17.0.2 with PID 15108 (C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector\target\classes started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
+2026-12-03T13:54:36.057+03:00  INFO 15108 --- [moex-collector] [main] com.trading.CollectorApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T13:54:36.630+03:00  INFO 15108 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T13:54:36.740+03:00  INFO 15108 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 103 ms. Found 2 JPA repository interfaces.
+2026-12-03T13:54:37.373+03:00  INFO 15108 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-03T13:54:37.380+03:00  INFO 15108 --- [moex-collector] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T13:54:37.380+03:00  INFO 15108 --- [moex-collector] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-12-03T13:54:37.442+03:00  INFO 15108 --- [moex-collector] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-03T13:54:37.443+03:00  INFO 15108 --- [moex-collector] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1326 ms
+2026-12-03T13:54:37.538+03:00  INFO 15108 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T13:54:37.692+03:00  INFO 15108 --- [moex-collector] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@168142da
+2026-12-03T13:54:37.694+03:00  INFO 15108 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T13:54:37.750+03:00  INFO 15108 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-12-03T13:54:37.751+03:00  INFO 15108 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-12-03T13:54:37.751+03:00  INFO 15108 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-12-03T13:54:37.763+03:00  INFO 15108 --- [moex-collector] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/trading_data (PostgreSQL 18.3)
+2026-12-03T13:54:37.772+03:00  WARN 15108 --- [moex-collector] [main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 18.3 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-12-03T13:54:37.838+03:00  INFO 15108 --- [moex-collector] [main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.045s)
+2026-12-03T13:54:37.853+03:00  INFO 15108 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 4
+2026-12-03T13:54:37.856+03:00  INFO 15108 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-03T13:54:37.928+03:00  INFO 15108 --- [moex-collector] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-03T13:54:37.982+03:00  INFO 15108 --- [moex-collector] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-12-03T13:54:38.021+03:00  INFO 15108 --- [moex-collector] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-03T13:54:38.245+03:00  INFO 15108 --- [moex-collector] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T13:54:38.317+03:00  WARN 15108 --- [moex-collector] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-03T13:54:38.965+03:00  INFO 15108 --- [moex-collector] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T13:54:39.058+03:00  INFO 15108 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T13:54:39.293+03:00  INFO 15108 --- [moex-collector] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-03T13:54:39.669+03:00  WARN 15108 --- [moex-collector] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-03T13:54:39.998+03:00  INFO 15108 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-12-03T13:54:40.010+03:00  INFO 15108 --- [moex-collector] [main] com.trading.CollectorApplication         : Started CollectorApplication in 4.368 seconds (process running for 4.667)
+2026-12-03T13:54:40.012+03:00  INFO 15108 --- [moex-collector] [main] com.trading.config.DataInitializer       : === CHECKING DATABASE ===
+2026-12-03T13:54:40.154+03:00  INFO 15108 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for SBER is from 2026-10-30. Loading 34 missing days.
+2026-12-03T13:54:40.154+03:00  INFO 15108 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for SBER from 2026-10-30 to 2026-12-03
+2026-12-03T13:54:40.154+03:00  INFO 15108 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for SBER from 2026-10-30 to 2026-12-03
+2026-12-03T13:54:41.152+03:00  INFO 15108 --- [moex-collector] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-03T13:54:41.155+03:00  WARN 15108 --- [moex-collector] [reactor-http-nio-2] r.netty.http.client.HttpClientConnect    : [4343191d, L:/10.0.236.10:60184 - R:iss.moex.com/85.118.181.24:443] The connection observed an error
+
+javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:131) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:371) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:314) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:309) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1357) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1232) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1175) ~[na:na]
+	at java.base/sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:396) ~[na:na]
+	at java.base/sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:480) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1277) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1264) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:712) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask.run(SSLEngineImpl.java:1209) ~[na:na]
+	at io.netty.handler.ssl.SslHandler.runDelegatedTasks(SslHandler.java:1651) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1497) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1338) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1387) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:529) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:468) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:439) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:249) ~[na:na]
+	at java.base/sun.security.validator.Validator.validate(Validator.java:264) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:285) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:144) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1335) ~[na:na]
+	... 31 common frames omitted
+Caused by: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.build(SunCertPathBuilder.java:141) ~[na:na]
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.engineBuild(SunCertPathBuilder.java:126) ~[na:na]
+	at java.base/java.security.cert.CertPathBuilder.build(CertPathBuilder.java:297) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:434) ~[na:na]
+	... 36 common frames omitted
+
+2026-12-03T13:54:41.170+03:00  WARN 15108 --- [moex-collector] [reactor-http-nio-2] r.netty.http.client.HttpClientConnect    : [4343191d, L:/10.0.236.10:60184 ! R:iss.moex.com/85.118.181.24:443] The connection observed an error
+
+io.netty.handler.codec.DecoderException: javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:499) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:131) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:371) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:314) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:309) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1357) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1232) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1175) ~[na:na]
+	at java.base/sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:396) ~[na:na]
+	at java.base/sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:480) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1277) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1264) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:712) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask.run(SSLEngineImpl.java:1209) ~[na:na]
+	at io.netty.handler.ssl.SslHandler.runDelegatedTasks(SslHandler.java:1651) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1497) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1338) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1387) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:529) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:468) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	... 17 common frames omitted
+Caused by: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:439) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:249) ~[na:na]
+	at java.base/sun.security.validator.Validator.validate(Validator.java:264) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:285) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:144) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1335) ~[na:na]
+	... 31 common frames omitted
+Caused by: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.build(SunCertPathBuilder.java:141) ~[na:na]
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.engineBuild(SunCertPathBuilder.java:126) ~[na:na]
+	at java.base/java.security.cert.CertPathBuilder.build(CertPathBuilder.java:297) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:434) ~[na:na]
+	... 36 common frames omitted
+
+2026-12-03T13:54:41.180+03:00 ERROR 15108 --- [moex-collector] [main] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.IllegalStateException: Failed to execute CommandLineRunner
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:789) ~[spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:770) ~[spring-boot-3.2.0.jar:3.2.0]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:765) ~[spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:330) ~[spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331) ~[spring-boot-3.2.0.jar:3.2.0]
+	at com.trading.CollectorApplication.main(CollectorApplication.java:12) ~[classes/:na]
+Caused by: org.springframework.web.reactive.function.client.WebClientRequestException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at org.springframework.web.reactive.function.client.ExchangeFunctions$DefaultExchangeFunction.lambda$wrapException$9(ExchangeFunctions.java:136) ~[spring-webflux-6.1.1.jar:6.1.1]
+	Suppressed: reactor.core.publisher.FluxOnAssembly$OnAssemblyException: 
+Error has been observed at the following site(s):
+	*__checkpoint ? Request to GET https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/SBER/candles.json?interval=24&from=2026-10-30&till=2026-12-03&start=0 [DefaultWebClient]
+Original Stack Trace:
+		at org.springframework.web.reactive.function.client.ExchangeFunctions$DefaultExchangeFunction.lambda$wrapException$9(ExchangeFunctions.java:136) ~[spring-webflux-6.1.1.jar:6.1.1]
+		at reactor.core.publisher.MonoErrorSupplied.subscribe(MonoErrorSupplied.java:55) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.Mono.subscribe(Mono.java:4512) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxOnErrorResume$ResumeSubscriber.onError(FluxOnErrorResume.java:103) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxPeek$PeekSubscriber.onError(FluxPeek.java:222) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxPeek$PeekSubscriber.onError(FluxPeek.java:222) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxPeek$PeekSubscriber.onError(FluxPeek.java:222) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.MonoNext$NextSubscriber.onError(MonoNext.java:93) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.MonoFlatMapMany$FlatMapManyMain.onError(MonoFlatMapMany.java:204) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.SerializedSubscriber.onError(SerializedSubscriber.java:124) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxRetryWhen$RetryWhenMainSubscriber.whenError(FluxRetryWhen.java:228) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxRetryWhen$RetryWhenOtherSubscriber.onError(FluxRetryWhen.java:278) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxContextWrite$ContextWriteSubscriber.onError(FluxContextWrite.java:121) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxConcatMapNoPrefetch$FluxConcatMapNoPrefetchSubscriber.maybeOnError(FluxConcatMapNoPrefetch.java:326) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxConcatMapNoPrefetch$FluxConcatMapNoPrefetchSubscriber.onNext(FluxConcatMapNoPrefetch.java:211) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxContextWrite$ContextWriteSubscriber.onNext(FluxContextWrite.java:107) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.SinkManyEmitterProcessor.drain(SinkManyEmitterProcessor.java:476) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.SinkManyEmitterProcessor$EmitterInner.drainParent(SinkManyEmitterProcessor.java:620) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxPublish$PubSubInner.request(FluxPublish.java:874) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxContextWrite$ContextWriteSubscriber.request(FluxContextWrite.java:136) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxConcatMapNoPrefetch$FluxConcatMapNoPrefetchSubscriber.request(FluxConcatMapNoPrefetch.java:336) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxContextWrite$ContextWriteSubscriber.request(FluxContextWrite.java:136) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.Operators$DeferredSubscription.request(Operators.java:1743) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxRetryWhen$RetryWhenMainSubscriber.onError(FluxRetryWhen.java:195) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.MonoCreate$DefaultMonoSink.error(MonoCreate.java:205) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.netty.http.client.HttpClientConnect$MonoHttpConnect$ClientTransportSubscriber.onError(HttpClientConnect.java:311) ~[reactor-netty-http-1.1.13.jar:1.1.13]
+		at reactor.core.publisher.MonoCreate$DefaultMonoSink.error(MonoCreate.java:205) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.netty.resources.DefaultPooledConnectionProvider$DisposableAcquire.onUncaughtException(DefaultPooledConnectionProvider.java:212) ~[reactor-netty-core-1.1.13.jar:1.1.13]
+		at reactor.netty.resources.DefaultPooledConnectionProvider$PooledConnection.onUncaughtException(DefaultPooledConnectionProvider.java:466) ~[reactor-netty-core-1.1.13.jar:1.1.13]
+		at reactor.netty.channel.ChannelOperationsHandler.exceptionCaught(ChannelOperationsHandler.java:148) ~[reactor-netty-core-1.1.13.jar:1.1.13]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:346) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:325) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireExceptionCaught(AbstractChannelHandlerContext.java:317) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireExceptionCaught(CombinedChannelDuplexHandler.java:424) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.ChannelHandlerAdapter.exceptionCaught(ChannelHandlerAdapter.java:92) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.CombinedChannelDuplexHandler$1.fireExceptionCaught(CombinedChannelDuplexHandler.java:145) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.ChannelInboundHandlerAdapter.exceptionCaught(ChannelInboundHandlerAdapter.java:143) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.CombinedChannelDuplexHandler.exceptionCaught(CombinedChannelDuplexHandler.java:231) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:346) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:325) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireExceptionCaught(AbstractChannelHandlerContext.java:317) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at reactor.netty.tcp.SslProvider$SslReadHandler.userEventTriggered(SslProvider.java:864) ~[reactor-netty-core-1.1.13.jar:1.1.13]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeUserEventTriggered(AbstractChannelHandlerContext.java:400) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeUserEventTriggered(AbstractChannelHandlerContext.java:376) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireUserEventTriggered(AbstractChannelHandlerContext.java:368) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.ssl.SslHandler.handleUnwrapThrowable(SslHandler.java:1362) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1343) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1387) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:529) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:468) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+		at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+	Suppressed: java.lang.Exception: #block terminated with an error
+		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:103) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.Mono.block(Mono.java:1728) ~[reactor-core-3.6.0.jar:3.6.0]
+		at com.trading.service.MoexDataService.fetchCandles(MoexDataService.java:113) ~[classes/:na]
+		at com.trading.config.DataInitializer.loadInitialDataByPeriod(DataInitializer.java:78) ~[classes/:na]
+		at com.trading.config.DataInitializer.run(DataInitializer.java:67) ~[classes/:na]
+		at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:786) ~[spring-boot-3.2.0.jar:3.2.0]
+		at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:770) ~[spring-boot-3.2.0.jar:3.2.0]
+		at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183) ~[na:na]
+		at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+		at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[na:na]
+		at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[na:na]
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+		at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+		at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:765) ~[spring-boot-3.2.0.jar:3.2.0]
+		at org.springframework.boot.SpringApplication.run(SpringApplication.java:330) ~[spring-boot-3.2.0.jar:3.2.0]
+		at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-3.2.0.jar:3.2.0]
+		at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331) ~[spring-boot-3.2.0.jar:3.2.0]
+		at com.trading.CollectorApplication.main(CollectorApplication.java:12) ~[classes/:na]
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:131) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:371) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:314) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:309) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1357) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1232) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1175) ~[na:na]
+	at java.base/sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:396) ~[na:na]
+	at java.base/sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:480) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1277) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1264) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:712) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask.run(SSLEngineImpl.java:1209) ~[na:na]
+	at io.netty.handler.ssl.SslHandler.runDelegatedTasks(SslHandler.java:1651) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1497) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1338) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1387) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:529) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:468) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:439) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:249) ~[na:na]
+	at java.base/sun.security.validator.Validator.validate(Validator.java:264) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:285) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:144) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1335) ~[na:na]
+	... 31 common frames omitted
+Caused by: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.build(SunCertPathBuilder.java:141) ~[na:na]
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.engineBuild(SunCertPathBuilder.java:126) ~[na:na]
+	at java.base/java.security.cert.CertPathBuilder.build(CertPathBuilder.java:297) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:434) ~[na:na]
+	... 36 common frames omitted
+
+2026-12-03T13:54:43.327+03:00  INFO 15108 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T13:54:43.330+03:00  INFO 15108 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-03T13:54:43.333+03:00  INFO 15108 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-03T14:04:12.764+03:00  INFO 7052 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Starting ApiSecuritiesControllerTest using Java 17.0.2 with PID 7052 (started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
+2026-12-03T14:04:12.766+03:00  INFO 7052 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T14:04:16.125+03:00  INFO 7052 --- [moex-collector] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T14:04:16.125+03:00  INFO 7052 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T14:04:16.127+03:00  INFO 7052 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-03T14:04:16.264+03:00  INFO 7052 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Started ApiSecuritiesControllerTest in 3.96 seconds (process running for 5.805)
+2026-12-03T14:04:25.999+03:00  INFO 14868 --- [moex-collector] [main] com.trading.CollectorApplication         : Starting CollectorApplication using Java 17.0.2 with PID 14868 (C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector\target\classes started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
+2026-12-03T14:04:26.002+03:00  INFO 14868 --- [moex-collector] [main] com.trading.CollectorApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T14:04:26.594+03:00  INFO 14868 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T14:04:26.708+03:00  INFO 14868 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 98 ms. Found 2 JPA repository interfaces.
+2026-12-03T14:04:27.327+03:00  INFO 14868 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-03T14:04:27.336+03:00  INFO 14868 --- [moex-collector] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T14:04:27.336+03:00  INFO 14868 --- [moex-collector] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-12-03T14:04:27.409+03:00  INFO 14868 --- [moex-collector] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-03T14:04:27.409+03:00  INFO 14868 --- [moex-collector] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1334 ms
+2026-12-03T14:04:27.509+03:00  INFO 14868 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T14:04:27.679+03:00  INFO 14868 --- [moex-collector] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@47a4eee2
+2026-12-03T14:04:27.681+03:00  INFO 14868 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T14:04:27.736+03:00  INFO 14868 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-12-03T14:04:27.737+03:00  INFO 14868 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-12-03T14:04:27.737+03:00  INFO 14868 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-12-03T14:04:27.748+03:00  INFO 14868 --- [moex-collector] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/trading_data (PostgreSQL 18.3)
+2026-12-03T14:04:27.756+03:00  WARN 14868 --- [moex-collector] [main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 18.3 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-12-03T14:04:27.805+03:00  INFO 14868 --- [moex-collector] [main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.036s)
+2026-12-03T14:04:27.946+03:00  INFO 14868 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 4
+2026-12-03T14:04:27.949+03:00  INFO 14868 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-03T14:04:28.020+03:00  INFO 14868 --- [moex-collector] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-03T14:04:28.073+03:00  INFO 14868 --- [moex-collector] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-12-03T14:04:28.103+03:00  INFO 14868 --- [moex-collector] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-03T14:04:28.297+03:00  INFO 14868 --- [moex-collector] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T14:04:28.349+03:00  WARN 14868 --- [moex-collector] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-03T14:04:29.065+03:00  INFO 14868 --- [moex-collector] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T14:04:29.118+03:00  INFO 14868 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T14:04:29.384+03:00  INFO 14868 --- [moex-collector] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-03T14:04:29.713+03:00  WARN 14868 --- [moex-collector] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-03T14:04:30.051+03:00  INFO 14868 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-12-03T14:04:30.062+03:00  INFO 14868 --- [moex-collector] [main] com.trading.CollectorApplication         : Started CollectorApplication in 4.471 seconds (process running for 4.752)
+2026-12-03T14:04:30.063+03:00  INFO 14868 --- [moex-collector] [main] com.trading.config.DataInitializer       : === CHECKING DATABASE ===
+2026-12-03T14:04:30.197+03:00  INFO 14868 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for SBER is from 2026-10-30. Loading 34 missing days.
+2026-12-03T14:04:30.197+03:00  INFO 14868 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for SBER from 2026-10-30 to 2026-12-03
+2026-12-03T14:04:30.198+03:00  INFO 14868 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for SBER from 2026-10-30 to 2026-12-03
+2026-12-03T14:04:31.240+03:00  INFO 14868 --- [moex-collector] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-03T14:04:31.243+03:00  WARN 14868 --- [moex-collector] [reactor-http-nio-2] r.netty.http.client.HttpClientConnect    : [a4d85585, L:/10.0.236.10:55698 - R:iss.moex.com/85.118.181.24:443] The connection observed an error
+
+javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:131) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:371) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:314) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:309) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1357) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1232) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1175) ~[na:na]
+	at java.base/sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:396) ~[na:na]
+	at java.base/sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:480) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1277) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1264) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:712) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask.run(SSLEngineImpl.java:1209) ~[na:na]
+	at io.netty.handler.ssl.SslHandler.runDelegatedTasks(SslHandler.java:1651) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1497) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1338) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1387) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:529) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:468) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:439) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:249) ~[na:na]
+	at java.base/sun.security.validator.Validator.validate(Validator.java:264) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:285) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:144) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1335) ~[na:na]
+	... 31 common frames omitted
+Caused by: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.build(SunCertPathBuilder.java:141) ~[na:na]
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.engineBuild(SunCertPathBuilder.java:126) ~[na:na]
+	at java.base/java.security.cert.CertPathBuilder.build(CertPathBuilder.java:297) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:434) ~[na:na]
+	... 36 common frames omitted
+
+2026-12-03T14:04:31.258+03:00  WARN 14868 --- [moex-collector] [reactor-http-nio-2] r.netty.http.client.HttpClientConnect    : [a4d85585, L:/10.0.236.10:55698 ! R:iss.moex.com/85.118.181.24:443] The connection observed an error
+
+io.netty.handler.codec.DecoderException: javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:499) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:131) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:371) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:314) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:309) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1357) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1232) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1175) ~[na:na]
+	at java.base/sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:396) ~[na:na]
+	at java.base/sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:480) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1277) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1264) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:712) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask.run(SSLEngineImpl.java:1209) ~[na:na]
+	at io.netty.handler.ssl.SslHandler.runDelegatedTasks(SslHandler.java:1651) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1497) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1338) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1387) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:529) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:468) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	... 17 common frames omitted
+Caused by: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:439) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:249) ~[na:na]
+	at java.base/sun.security.validator.Validator.validate(Validator.java:264) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:285) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:144) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1335) ~[na:na]
+	... 31 common frames omitted
+Caused by: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.build(SunCertPathBuilder.java:141) ~[na:na]
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.engineBuild(SunCertPathBuilder.java:126) ~[na:na]
+	at java.base/java.security.cert.CertPathBuilder.build(CertPathBuilder.java:297) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:434) ~[na:na]
+	... 36 common frames omitted
+
+2026-12-03T14:04:31.267+03:00 ERROR 14868 --- [moex-collector] [main] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.IllegalStateException: Failed to execute CommandLineRunner
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:789) ~[spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:770) ~[spring-boot-3.2.0.jar:3.2.0]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:765) ~[spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:330) ~[spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331) ~[spring-boot-3.2.0.jar:3.2.0]
+	at com.trading.CollectorApplication.main(CollectorApplication.java:12) ~[classes/:na]
+Caused by: org.springframework.web.reactive.function.client.WebClientRequestException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at org.springframework.web.reactive.function.client.ExchangeFunctions$DefaultExchangeFunction.lambda$wrapException$9(ExchangeFunctions.java:136) ~[spring-webflux-6.1.1.jar:6.1.1]
+	Suppressed: reactor.core.publisher.FluxOnAssembly$OnAssemblyException: 
+Error has been observed at the following site(s):
+	*__checkpoint ? Request to GET https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/SBER/candles.json?interval=24&from=2026-10-30&till=2026-12-03&start=0 [DefaultWebClient]
+Original Stack Trace:
+		at org.springframework.web.reactive.function.client.ExchangeFunctions$DefaultExchangeFunction.lambda$wrapException$9(ExchangeFunctions.java:136) ~[spring-webflux-6.1.1.jar:6.1.1]
+		at reactor.core.publisher.MonoErrorSupplied.subscribe(MonoErrorSupplied.java:55) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.Mono.subscribe(Mono.java:4512) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxOnErrorResume$ResumeSubscriber.onError(FluxOnErrorResume.java:103) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxPeek$PeekSubscriber.onError(FluxPeek.java:222) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxPeek$PeekSubscriber.onError(FluxPeek.java:222) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxPeek$PeekSubscriber.onError(FluxPeek.java:222) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.MonoNext$NextSubscriber.onError(MonoNext.java:93) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.MonoFlatMapMany$FlatMapManyMain.onError(MonoFlatMapMany.java:204) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.SerializedSubscriber.onError(SerializedSubscriber.java:124) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxRetryWhen$RetryWhenMainSubscriber.whenError(FluxRetryWhen.java:228) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxRetryWhen$RetryWhenOtherSubscriber.onError(FluxRetryWhen.java:278) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxContextWrite$ContextWriteSubscriber.onError(FluxContextWrite.java:121) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxConcatMapNoPrefetch$FluxConcatMapNoPrefetchSubscriber.maybeOnError(FluxConcatMapNoPrefetch.java:326) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxConcatMapNoPrefetch$FluxConcatMapNoPrefetchSubscriber.onNext(FluxConcatMapNoPrefetch.java:211) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxContextWrite$ContextWriteSubscriber.onNext(FluxContextWrite.java:107) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.SinkManyEmitterProcessor.drain(SinkManyEmitterProcessor.java:476) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.SinkManyEmitterProcessor$EmitterInner.drainParent(SinkManyEmitterProcessor.java:620) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxPublish$PubSubInner.request(FluxPublish.java:874) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxContextWrite$ContextWriteSubscriber.request(FluxContextWrite.java:136) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxConcatMapNoPrefetch$FluxConcatMapNoPrefetchSubscriber.request(FluxConcatMapNoPrefetch.java:336) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxContextWrite$ContextWriteSubscriber.request(FluxContextWrite.java:136) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.Operators$DeferredSubscription.request(Operators.java:1743) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.FluxRetryWhen$RetryWhenMainSubscriber.onError(FluxRetryWhen.java:195) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.MonoCreate$DefaultMonoSink.error(MonoCreate.java:205) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.netty.http.client.HttpClientConnect$MonoHttpConnect$ClientTransportSubscriber.onError(HttpClientConnect.java:311) ~[reactor-netty-http-1.1.13.jar:1.1.13]
+		at reactor.core.publisher.MonoCreate$DefaultMonoSink.error(MonoCreate.java:205) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.netty.resources.DefaultPooledConnectionProvider$DisposableAcquire.onUncaughtException(DefaultPooledConnectionProvider.java:212) ~[reactor-netty-core-1.1.13.jar:1.1.13]
+		at reactor.netty.resources.DefaultPooledConnectionProvider$PooledConnection.onUncaughtException(DefaultPooledConnectionProvider.java:466) ~[reactor-netty-core-1.1.13.jar:1.1.13]
+		at reactor.netty.channel.ChannelOperationsHandler.exceptionCaught(ChannelOperationsHandler.java:148) ~[reactor-netty-core-1.1.13.jar:1.1.13]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:346) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:325) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireExceptionCaught(AbstractChannelHandlerContext.java:317) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireExceptionCaught(CombinedChannelDuplexHandler.java:424) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.ChannelHandlerAdapter.exceptionCaught(ChannelHandlerAdapter.java:92) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.CombinedChannelDuplexHandler$1.fireExceptionCaught(CombinedChannelDuplexHandler.java:145) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.ChannelInboundHandlerAdapter.exceptionCaught(ChannelInboundHandlerAdapter.java:143) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.CombinedChannelDuplexHandler.exceptionCaught(CombinedChannelDuplexHandler.java:231) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:346) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:325) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireExceptionCaught(AbstractChannelHandlerContext.java:317) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at reactor.netty.tcp.SslProvider$SslReadHandler.userEventTriggered(SslProvider.java:864) ~[reactor-netty-core-1.1.13.jar:1.1.13]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeUserEventTriggered(AbstractChannelHandlerContext.java:400) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeUserEventTriggered(AbstractChannelHandlerContext.java:376) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireUserEventTriggered(AbstractChannelHandlerContext.java:368) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.ssl.SslHandler.handleUnwrapThrowable(SslHandler.java:1362) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1343) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1387) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:529) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:468) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+		at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+		at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+	Suppressed: java.lang.Exception: #block terminated with an error
+		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:103) ~[reactor-core-3.6.0.jar:3.6.0]
+		at reactor.core.publisher.Mono.block(Mono.java:1728) ~[reactor-core-3.6.0.jar:3.6.0]
+		at com.trading.service.MoexDataService.fetchCandles(MoexDataService.java:113) ~[classes/:na]
+		at com.trading.config.DataInitializer.loadInitialDataByPeriod(DataInitializer.java:78) ~[classes/:na]
+		at com.trading.config.DataInitializer.run(DataInitializer.java:67) ~[classes/:na]
+		at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:786) ~[spring-boot-3.2.0.jar:3.2.0]
+		at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:770) ~[spring-boot-3.2.0.jar:3.2.0]
+		at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183) ~[na:na]
+		at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+		at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[na:na]
+		at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[na:na]
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+		at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+		at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:765) ~[spring-boot-3.2.0.jar:3.2.0]
+		at org.springframework.boot.SpringApplication.run(SpringApplication.java:330) ~[spring-boot-3.2.0.jar:3.2.0]
+		at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-3.2.0.jar:3.2.0]
+		at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331) ~[spring-boot-3.2.0.jar:3.2.0]
+		at com.trading.CollectorApplication.main(CollectorApplication.java:12) ~[classes/:na]
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:131) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:371) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:314) ~[na:na]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:309) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1357) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1232) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1175) ~[na:na]
+	at java.base/sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:396) ~[na:na]
+	at java.base/sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:480) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1277) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask$DelegatedAction.run(SSLEngineImpl.java:1264) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:712) ~[na:na]
+	at java.base/sun.security.ssl.SSLEngineImpl$DelegatedTask.run(SSLEngineImpl.java:1209) ~[na:na]
+	at io.netty.handler.ssl.SslHandler.runDelegatedTasks(SslHandler.java:1651) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1497) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1338) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1387) ~[netty-handler-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:529) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:468) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290) ~[netty-codec-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.101.Final.jar:4.1.101.Final]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:439) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:249) ~[na:na]
+	at java.base/sun.security.validator.Validator.validate(Validator.java:264) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:285) ~[na:na]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:144) ~[na:na]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1335) ~[na:na]
+	... 31 common frames omitted
+Caused by: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.build(SunCertPathBuilder.java:141) ~[na:na]
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.engineBuild(SunCertPathBuilder.java:126) ~[na:na]
+	at java.base/java.security.cert.CertPathBuilder.build(CertPathBuilder.java:297) ~[na:na]
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:434) ~[na:na]
+	... 36 common frames omitted
+
+2026-12-03T14:04:33.382+03:00  INFO 14868 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T14:04:33.384+03:00  INFO 14868 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-03T14:04:33.389+03:00  INFO 14868 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-03T14:38:50.264+03:00  INFO 20496 --- [moex-collector] [main] com.trading.CollectorApplication         : Starting CollectorApplication using Java 17.0.2 with PID 20496 (C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector\target\classes started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
+2026-12-03T14:38:50.268+03:00  INFO 20496 --- [moex-collector] [main] com.trading.CollectorApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T14:38:51.909+03:00  INFO 20496 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T14:38:52.443+03:00  INFO 20496 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 502 ms. Found 2 JPA repository interfaces.
+2026-12-03T14:38:55.614+03:00  INFO 20496 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-03T14:38:55.659+03:00  INFO 20496 --- [moex-collector] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T14:38:55.660+03:00  INFO 20496 --- [moex-collector] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-12-03T14:38:55.943+03:00  INFO 20496 --- [moex-collector] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-03T14:38:55.945+03:00  INFO 20496 --- [moex-collector] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5544 ms
+2026-12-03T14:38:56.333+03:00  INFO 20496 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T14:38:57.011+03:00  INFO 20496 --- [moex-collector] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@35bd8bc9
+2026-12-03T14:38:57.019+03:00  INFO 20496 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T14:38:57.317+03:00  INFO 20496 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-12-03T14:38:57.319+03:00  INFO 20496 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-12-03T14:38:57.320+03:00  INFO 20496 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-12-03T14:38:57.383+03:00  INFO 20496 --- [moex-collector] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/trading_data (PostgreSQL 18.3)
+2026-12-03T14:38:57.406+03:00  WARN 20496 --- [moex-collector] [main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 18.3 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-12-03T14:38:57.596+03:00  INFO 20496 --- [moex-collector] [main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.127s)
+2026-12-03T14:38:57.622+03:00  INFO 20496 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 4
+2026-12-03T14:38:57.630+03:00  INFO 20496 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-03T14:38:57.936+03:00  INFO 20496 --- [moex-collector] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-03T14:38:58.194+03:00  INFO 20496 --- [moex-collector] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-12-03T14:38:58.341+03:00  INFO 20496 --- [moex-collector] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-03T14:38:59.182+03:00  INFO 20496 --- [moex-collector] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T14:38:59.409+03:00  WARN 20496 --- [moex-collector] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-03T14:39:02.282+03:00  INFO 20496 --- [moex-collector] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T14:39:02.510+03:00  INFO 20496 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T14:39:03.655+03:00  INFO 20496 --- [moex-collector] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-03T14:39:05.419+03:00  WARN 20496 --- [moex-collector] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-03T14:39:06.908+03:00  INFO 20496 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-12-03T14:39:06.956+03:00  INFO 20496 --- [moex-collector] [main] com.trading.CollectorApplication         : Started CollectorApplication in 17.677 seconds (process running for 18.602)
+2026-12-03T14:39:06.963+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : === CHECKING DATABASE ===
+2026-12-03T14:39:07.592+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for SBER is from 2026-10-30. Loading 34 missing days.
+2026-12-03T14:39:07.593+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for SBER from 2026-10-30 to 2026-12-03
+2026-12-03T14:39:07.593+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for SBER from 2026-10-30 to 2026-12-03
+2026-12-03T14:39:10.874+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 33 candles for SBER
+2026-12-03T14:39:10.877+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 33 for SBER, total so far: 33
+2026-12-03T14:39:11.794+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 0 candles for SBER
+2026-12-03T14:39:12.063+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : SBER: loaded 33 candles
+2026-12-03T14:39:12.068+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for GAZP is from 2026-10-30. Loading 34 missing days.
+2026-12-03T14:39:12.069+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for GAZP from 2026-10-30 to 2026-12-03
+2026-12-03T14:39:12.069+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for GAZP from 2026-10-30 to 2026-12-03
+2026-12-03T14:39:12.171+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 33 candles for GAZP
+2026-12-03T14:39:12.172+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 33 for GAZP, total so far: 33
+2026-12-03T14:39:12.249+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 0 candles for GAZP
+2026-12-03T14:39:12.343+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : GAZP: loaded 33 candles
+2026-12-03T14:39:12.352+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for LKOH is from 2026-10-30. Loading 34 missing days.
+2026-12-03T14:39:12.352+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for LKOH from 2026-10-30 to 2026-12-03
+2026-12-03T14:39:12.352+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for LKOH from 2026-10-30 to 2026-12-03
+2026-12-03T14:39:12.432+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 33 candles for LKOH
+2026-12-03T14:39:12.432+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 33 for LKOH, total so far: 33
+2026-12-03T14:39:12.699+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 0 candles for LKOH
+2026-12-03T14:39:12.772+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : LKOH: loaded 33 candles
+2026-12-03T14:39:12.781+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for MTSS is from 2026-10-30. Loading 34 missing days.
+2026-12-03T14:39:12.783+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for MTSS from 2026-10-30 to 2026-12-03
+2026-12-03T14:39:12.783+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for MTSS from 2026-10-30 to 2026-12-03
+2026-12-03T14:39:12.936+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 33 candles for MTSS
+2026-12-03T14:39:12.936+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 33 for MTSS, total so far: 33
+2026-12-03T14:39:13.409+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 0 candles for MTSS
+2026-12-03T14:39:13.484+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : MTSS: loaded 33 candles
+2026-12-03T14:39:13.490+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : Latest candle for YDEX is from 2026-10-30. Loading 34 missing days.
+2026-12-03T14:39:13.491+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : Loading data for YDEX from 2026-10-30 to 2026-12-03
+2026-12-03T14:39:13.491+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loading candles for YDEX from 2026-10-30 to 2026-12-03
+2026-12-03T14:39:13.568+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 33 candles for YDEX
+2026-12-03T14:39:13.569+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Fetched batch of 33 for YDEX, total so far: 33
+2026-12-03T14:39:13.967+03:00  INFO 20496 --- [moex-collector] [main] com.trading.service.MoexDataService      : Loaded 0 candles for YDEX
+2026-12-03T14:39:14.045+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : YDEX: loaded 33 candles
+2026-12-03T14:39:14.046+03:00  INFO 20496 --- [moex-collector] [main] com.trading.config.DataInitializer       : === INITIAL DATA CHECK COMPLETED ===
+2026-12-03T14:40:08.414+03:00  INFO 20496 --- [moex-collector] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-03T14:40:08.415+03:00  INFO 20496 --- [moex-collector] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-03T14:40:08.421+03:00  INFO 20496 --- [moex-collector] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-12-03T14:40:41.194+03:00  INFO 21484 --- [moex-collector] [main] com.trading.CollectorApplication         : Starting CollectorApplication using Java 17.0.2 with PID 21484 (C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector\target\classes started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
+2026-12-03T14:40:41.199+03:00  INFO 21484 --- [moex-collector] [main] com.trading.CollectorApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T14:40:42.301+03:00  INFO 21484 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T14:40:42.535+03:00  INFO 21484 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 218 ms. Found 2 JPA repository interfaces.
+2026-12-03T14:40:44.386+03:00  INFO 21484 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-03T14:40:44.412+03:00  INFO 21484 --- [moex-collector] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T14:40:44.419+03:00  INFO 21484 --- [moex-collector] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-12-03T14:40:44.601+03:00  INFO 21484 --- [moex-collector] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-03T14:40:44.612+03:00  INFO 21484 --- [moex-collector] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3310 ms
+2026-12-03T14:40:44.928+03:00  INFO 21484 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T14:40:45.370+03:00  INFO 21484 --- [moex-collector] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@45d56062
+2026-12-03T14:40:45.373+03:00  INFO 21484 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T14:40:45.529+03:00  INFO 21484 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-12-03T14:40:45.532+03:00  INFO 21484 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-12-03T14:40:45.545+03:00  INFO 21484 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-12-03T14:40:45.605+03:00  INFO 21484 --- [moex-collector] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/trading_data (PostgreSQL 18.3)
+2026-12-03T14:40:45.632+03:00  WARN 21484 --- [moex-collector] [main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 18.3 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-12-03T14:40:45.743+03:00  INFO 21484 --- [moex-collector] [main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.083s)
+2026-12-03T14:40:45.771+03:00  INFO 21484 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 4
+2026-12-03T14:40:45.781+03:00  INFO 21484 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-03T14:40:46.023+03:00  INFO 21484 --- [moex-collector] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-03T14:40:46.217+03:00  INFO 21484 --- [moex-collector] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-12-03T14:40:46.324+03:00  INFO 21484 --- [moex-collector] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-03T14:40:46.848+03:00  INFO 21484 --- [moex-collector] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T14:40:46.974+03:00  WARN 21484 --- [moex-collector] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-03T14:40:48.525+03:00  INFO 21484 --- [moex-collector] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T14:40:48.616+03:00  INFO 21484 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T14:40:49.129+03:00  INFO 21484 --- [moex-collector] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-03T14:40:49.901+03:00  WARN 21484 --- [moex-collector] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-03T14:40:50.604+03:00  WARN 21484 --- [moex-collector] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-12-03T14:40:50.609+03:00  INFO 21484 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T14:40:50.615+03:00  INFO 21484 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-03T14:40:50.640+03:00  INFO 21484 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-03T14:40:50.692+03:00  INFO 21484 --- [moex-collector] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-03T14:40:50.740+03:00 ERROR 21484 --- [moex-collector] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-12-03T14:41:41.369+03:00  INFO 19688 --- [moex-collector] [main] com.trading.CollectorApplication         : Starting CollectorApplication using Java 17.0.2 with PID 19688 (C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector\target\classes started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
+2026-12-03T14:41:41.372+03:00  INFO 19688 --- [moex-collector] [main] com.trading.CollectorApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T14:41:42.352+03:00  INFO 19688 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T14:41:42.544+03:00  INFO 19688 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 179 ms. Found 2 JPA repository interfaces.
+2026-12-03T14:41:43.813+03:00  INFO 19688 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-03T14:41:43.830+03:00  INFO 19688 --- [moex-collector] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T14:41:43.837+03:00  INFO 19688 --- [moex-collector] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-12-03T14:41:43.967+03:00  INFO 19688 --- [moex-collector] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-03T14:41:43.968+03:00  INFO 19688 --- [moex-collector] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2502 ms
+2026-12-03T14:41:44.158+03:00  INFO 19688 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T14:41:44.481+03:00  INFO 19688 --- [moex-collector] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@60bf494c
+2026-12-03T14:41:44.489+03:00  INFO 19688 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T14:41:44.628+03:00  INFO 19688 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-12-03T14:41:44.629+03:00  INFO 19688 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-12-03T14:41:44.630+03:00  INFO 19688 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-12-03T14:41:44.659+03:00  INFO 19688 --- [moex-collector] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/trading_data (PostgreSQL 18.3)
+2026-12-03T14:41:44.672+03:00  WARN 19688 --- [moex-collector] [main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 18.3 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-12-03T14:41:44.749+03:00  INFO 19688 --- [moex-collector] [main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.055s)
+2026-12-03T14:41:44.770+03:00  INFO 19688 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 4
+2026-12-03T14:41:44.776+03:00  INFO 19688 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-03T14:41:44.917+03:00  INFO 19688 --- [moex-collector] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-03T14:41:45.028+03:00  INFO 19688 --- [moex-collector] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-12-03T14:41:45.097+03:00  INFO 19688 --- [moex-collector] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-03T14:41:45.529+03:00  INFO 19688 --- [moex-collector] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T14:41:45.646+03:00  WARN 19688 --- [moex-collector] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-03T14:41:47.128+03:00  INFO 19688 --- [moex-collector] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T14:41:47.214+03:00  INFO 19688 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T14:41:47.702+03:00  INFO 19688 --- [moex-collector] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-03T14:41:48.483+03:00  WARN 19688 --- [moex-collector] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-03T14:41:49.150+03:00  WARN 19688 --- [moex-collector] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-12-03T14:41:49.153+03:00  INFO 19688 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T14:41:49.157+03:00  INFO 19688 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-03T14:41:49.183+03:00  INFO 19688 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-03T14:41:49.215+03:00  INFO 19688 --- [moex-collector] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-03T14:41:49.250+03:00 ERROR 19688 --- [moex-collector] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-12-03T14:45:35.577+03:00  INFO 10148 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Starting ApiSecuritiesControllerTest using Java 17.0.2 with PID 10148 (started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
+2026-12-03T14:45:35.581+03:00  INFO 10148 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T14:45:42.194+03:00  INFO 10148 --- [moex-collector] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T14:45:42.196+03:00  INFO 10148 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T14:45:42.198+03:00  INFO 10148 --- [moex-collector] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-03T14:45:42.613+03:00  INFO 10148 --- [moex-collector] [main] c.t.c.ApiSecuritiesControllerTest        : Started ApiSecuritiesControllerTest in 7.834 seconds (process running for 11.261)
+2026-12-03T14:46:19.304+03:00  INFO 17564 --- [moex-collector] [main] com.trading.CollectorApplication         : Starting CollectorApplication using Java 17.0.2 with PID 17564 (C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector\target\classes started by Acer in C:\Users\Acer\Desktop\Trading-Analysis\services\java-collector)
+2026-12-03T14:46:19.315+03:00  INFO 17564 --- [moex-collector] [main] com.trading.CollectorApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T14:46:20.625+03:00  INFO 17564 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T14:46:20.941+03:00  INFO 17564 --- [moex-collector] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 291 ms. Found 2 JPA repository interfaces.
+2026-12-03T14:46:22.917+03:00  INFO 17564 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-03T14:46:22.940+03:00  INFO 17564 --- [moex-collector] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T14:46:22.942+03:00  INFO 17564 --- [moex-collector] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-12-03T14:46:23.111+03:00  INFO 17564 --- [moex-collector] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-03T14:46:23.117+03:00  INFO 17564 --- [moex-collector] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3705 ms
+2026-12-03T14:46:23.310+03:00  INFO 17564 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T14:46:23.711+03:00  INFO 17564 --- [moex-collector] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4026461d
+2026-12-03T14:46:23.715+03:00  INFO 17564 --- [moex-collector] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T14:46:23.877+03:00  INFO 17564 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-12-03T14:46:23.881+03:00  INFO 17564 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-12-03T14:46:23.888+03:00  INFO 17564 --- [moex-collector] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-12-03T14:46:23.935+03:00  INFO 17564 --- [moex-collector] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/trading_data (PostgreSQL 18.3)
+2026-12-03T14:46:23.949+03:00  WARN 17564 --- [moex-collector] [main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 18.3 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-12-03T14:46:24.034+03:00  INFO 17564 --- [moex-collector] [main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.058s)
+2026-12-03T14:46:24.055+03:00  INFO 17564 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 4
+2026-12-03T14:46:24.064+03:00  INFO 17564 --- [moex-collector] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-03T14:46:24.218+03:00  INFO 17564 --- [moex-collector] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-03T14:46:24.360+03:00  INFO 17564 --- [moex-collector] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-12-03T14:46:24.441+03:00  INFO 17564 --- [moex-collector] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-03T14:46:24.919+03:00  INFO 17564 --- [moex-collector] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T14:46:25.037+03:00  WARN 17564 --- [moex-collector] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-03T14:46:26.768+03:00  INFO 17564 --- [moex-collector] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T14:46:26.886+03:00  INFO 17564 --- [moex-collector] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T14:46:27.440+03:00  INFO 17564 --- [moex-collector] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-03T14:46:28.268+03:00  WARN 17564 --- [moex-collector] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-03T14:46:29.356+03:00  INFO 17564 --- [moex-collector] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+2026-12-03T14:46:29.394+03:00  INFO 17564 --- [moex-collector] [main] com.trading.CollectorApplication         : Started CollectorApplication in 10.842 seconds (process running for 11.692)
+2026-12-03T14:46:29.401+03:00  INFO 17564 --- [moex-collector] [main] com.trading.config.DataInitializer       : === CHECKING DATABASE ===
+2026-12-03T14:46:29.663+03:00  INFO 17564 --- [moex-collector] [main] com.trading.config.DataInitializer       : Database contains up-to-date data for SBER. No need to load data.
+2026-12-03T14:46:29.667+03:00  INFO 17564 --- [moex-collector] [main] com.trading.config.DataInitializer       : Database contains up-to-date data for GAZP. No need to load data.
+2026-12-03T14:46:29.672+03:00  INFO 17564 --- [moex-collector] [main] com.trading.config.DataInitializer       : Database contains up-to-date data for LKOH. No need to load data.
+2026-12-03T14:46:29.679+03:00  INFO 17564 --- [moex-collector] [main] com.trading.config.DataInitializer       : Database contains up-to-date data for MTSS. No need to load data.
+2026-12-03T14:46:29.682+03:00  INFO 17564 --- [moex-collector] [main] com.trading.config.DataInitializer       : Database contains up-to-date data for YDEX. No need to load data.
+2026-12-03T14:46:29.684+03:00  INFO 17564 --- [moex-collector] [main] com.trading.config.DataInitializer       : === INITIAL DATA CHECK COMPLETED ===
