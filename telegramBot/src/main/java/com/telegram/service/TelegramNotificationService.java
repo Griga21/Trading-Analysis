@@ -12,9 +12,9 @@ import java.util.Map;
 public class TelegramNotificationService implements NotificationService {
 
     private final WebClient webClient = WebClient.create("https://api.telegram.org");
-    @Value ("${telegram.bot-token}")
+    @Value ("${TELEGRAM_BOT_TOKEN}")
     private String botToken;
-    @Value ("${telegram.chat-id}")
+    @Value ("${TELEGRAM_CHAT_ID}")
     private String chatId;
 
 

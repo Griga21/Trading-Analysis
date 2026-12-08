@@ -4,6 +4,8 @@ import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.util.Locale;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -26,8 +28,9 @@ public class TelegramController {
 
     private final NotificationService notifier;
     private final SignalNotificationRegistry notificationRegistry;
+    private final Logger logger = LoggerFactory.getLogger(TelegramController.class);
 
-    @Value("${analytics.api-token}")
+    @Value("${ANALYTICS_API_TOKEN}")
     private String analyticsApiToken;
 
     @PostMapping("/api/notify-test")
@@ -67,6 +70,7 @@ public class TelegramController {
 
     private boolean isAuthorized(String requestToken) {
         if (requestToken == null || analyticsApiToken == null || analyticsApiToken.isBlank()) {
+            logger.warn("Authorization failed: requestToken or analyticsApiToken is null or blank");
             return false;
         }
 
